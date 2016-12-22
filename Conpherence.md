@@ -1,0 +1,1 @@
+Set `metamta.conpherence.subject-prefix` to `[Konferencia]`
